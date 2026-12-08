@@ -9,3 +9,6 @@ Static website prepared for Vercel. Deploy this folder as a static project; no b
 
 Google Play requires an active, publicly accessible, non-editable web page and a policy that accurately covers the app's data handling, developer contact, security, and retention/deletion practices. Review the final policy against the released build and the Play Console Data safety form before submitting it.
 
+## Deployment
+
+The production site is connected to Vercel and deploys from the `main` branch when changes are pushed.
